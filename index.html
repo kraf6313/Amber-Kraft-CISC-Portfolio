@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amber Kraft | Portfolio</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=DM+Sans:wght@400;600&display=swap">
+    <link href="./main.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="wrap">
+        <header class="site-header">
+            <p class="brand">Amber Kraft</p>
+            <nav class="tabs">
+                <button class="tab active" id="home-btn">Home</button>
+                <button class="tab" id="skills-btn">Skills</button>
+                <button class="tab" id="projects-btn">Projects</button>
+                <button class="tab" id="resume-btn">Resume</button>
+                <button class="tab" id="reflection-btn">Reflection</button>
+            </nav>
+        </header>
+
+        <main>
+            <!-- About Me -->
+            <section class="panel active" id="home">
+                <div class="intro">
+                    <div class="intro-text">
+                        <p class="subtitle">University of St. Thomas · Class of 2027</p>
+                        <h1>Hi, I’m Amber.</h1>
+                        <p>My name is Amber Kraft, and I am graduating from the University of St. Thomas in May 2027 with degrees in Data Science (B.S.), Computer Science (B.S.), and Business Administration (B.A.).</p>
+                        <p>Combining these three fields of study has given me a deeper understanding of our world and society at the intersection of technology and business purpose. Studying management has strengthened my leadership and communication skills in a way that has benefitted all relationships in my life, not just in my work. Learning how to reveal truths through statistical analysis excites me and gives life to my skills.</p>
+                        <p>My idea of problem solving consists of diving into the details of a project. Understanding business operations and goals has equipped me to communicate technical projects in a way that is easily understandable to people without a technical background. Bringing in my philosophical interests and ethical convictions to a technical space has also given me a unique position to lead projects and discern not only what people can do with their work, but what they should do.</p>
+                        <div class="actions">
+                            <a class="btn" href="https://www.linkedin.com/in/amber-kraft-36819827b/">LinkedIn</a>
+                        </div>
+                    </div>
+                    <div class="portrait">
+                        <img src="images/portrait.jpg" alt="Portrait of Amber Kraft">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills -->
+            <section class="panel" id="skills">
+                <h2>Skills</h2>
+                <div class="skill-cols">
+                    <div>
+                        <h3>Software</h3>
+                        <p>Java / R / SQL / C / Python / Git / GitLab / IntelliJ / Eclipse / UML / Claude / Microsoft Suite / Snowflake / Databricks / JMP / Tableau</p>
+                    </div>
+                    <div>
+                        <h3>Transferable</h3>
+                        <p>Problem solving / Communication / Organization / Collaboration / Respectfulness / Dedication / Leadership / Hardworking / Detail-oriented / Critical thinking / Analysis</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section class="panel" id="projects">
+                <h2>Projects & experience</h2>
+                <p class="projects-intro">Stories from my time at St. Thomas, in and beyond computer science.</p>
+
+                <article class="project">
+                    <figure>
+                        <img src="images/day-in-the-life.jpg" alt="Day in the Life title screen asking: You're a UST student, what will you do today? with buttons for Move-In Day, Move-Out Day, Sunday reset and throwing a party">
+                    </figure>
+                    <div class="project-body">
+                        <p class="subtitle">Computer Science · CISC 480 capstone · team of 4</p>
+                        <h3>Day in the Life</h3>
+                        <p>For my CISC 480 senior capstone, I worked on a team of four to build “Day in the Life”, a choose your path sustainability game for our community partner, the UST Office of Sustainability Initiatives. Using HTML and JavaScript across four Agile sprints, we turned sustainability education into interactive fiction where every choice shows its impact. I served as our liaison to the office, helped design the branching storylines, assigned impact scores from 1 to 5 to each choice, and developed the ending summaries describing the player’s results.</p>
+                        <p>Students learn sustainability facts often, but rarely see how their own daily choices add up. The Office of Sustainability Initiatives wanted a more engaging way to reach them. Most of our team had little HTML and JavaScript experience, which made it hard to split coding evenly, and deciding how scoring should work took so long that it held up other systems. To help resolve this, I mapped the branching storylines in Lucidchart with a teammate and served as our liaison to the office, meeting with them to refine scoring and wording and to review our product. I assigned impact scores from 1 to 5 to balance each set of choices, added references specific to UST, built the ending summary that traces each player’s choices, and playtested the game with the office and other students.</p>
+                        <p>These initiatives helped us deliver a working game with branching choices, impact feedback, ending summaries and links to sustainability guides that the office can reuse each year at events, in class visits, and online. The ending summary I wrote reminds players that sustainability is a journey with no one right answer.</p>
+                        <p class="links"><a class="btn" href="https://elijahparkos.github.io/CISC480-Day-in-the-Life/" target="_blank">Play the game</a></p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <figure>
+                        <img src="images/dasc-qq-plot.png" alt="Q-Q plot of standardized residuals showing an S-shaped departure from normality">
+                    </figure>
+                    <div class="project-body">
+                        <p class="subtitle">Data science · DASC 240 · team of 3</p>
+                        <h3>Music and Anxiety Technical Report</h3>
+                        <p>In DASC 240, my team of three used R and linear regression to test whether music habits affect the anxiety levels people reported in a survey. Our technical writing walked through data cleaning, model selection and statistical inference, and reported the model’s limits. I focused on the technical writing and running regression models after helping clean the data.</p>
+                        <p>Music therapy is an emerging treatment for anxiety, and we wanted to know whether playing an instrument, hours of listening, or genre relate to the anxiety levels people reported. The data set had 33 variables and missing values, and our first model violated the normality condition. We narrowed predictors to those prior research linked to anxiety, used backwards elimination, dropped only incomplete cases in the variables we analyzed, and tested several transformations. We found no evidence that music habits affect anxiety, and we stated clearly that our model should not be generalized, recommending more objective anxiety measures for future work.</p>
+                        <div class="paper">
+                            <img src="papers/pages/DASC240_Technical_Report-01.jpg" alt="Music and Anxiety Technical Report, page 1 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-02.jpg" alt="Music and Anxiety Technical Report, page 2 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-03.jpg" alt="Music and Anxiety Technical Report, page 3 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-04.jpg" alt="Music and Anxiety Technical Report, page 4 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-05.jpg" alt="Music and Anxiety Technical Report, page 5 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-06.jpg" alt="Music and Anxiety Technical Report, page 6 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-07.jpg" alt="Music and Anxiety Technical Report, page 7 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-08.jpg" alt="Music and Anxiety Technical Report, page 8 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-09.jpg" alt="Music and Anxiety Technical Report, page 9 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-10.jpg" alt="Music and Anxiety Technical Report, page 10 of 11">
+                            <img src="papers/pages/DASC240_Technical_Report-11.jpg" alt="Music and Anxiety Technical Report, page 11 of 11">
+                        </div>
+                        <p class="links"><a class="btn" href="papers/DASC240_Technical_Report.pdf" target="_blank">Open PDF</a></p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <figure>
+                        <a href="images/snack-overflow-schema.png" target="_blank"><img src="images/snack-overflow-schema.png" alt="Entity relationship diagram of the Snack Overflow database with tables for inventory, food, recipes, grocery lists, usage log and stores"></a>
+                    </figure>
+                    <div class="project-body">
+                        <p class="subtitle">Computer Science · CISC 450 · team of 4</p>
+                        <h3>Snack Overflow</h3>
+                        <p>In CISC 450, my team of four built Snack Overflow, a kitchen inventory web app that tracks groceries, expiration dates, storage and recipes. I led the database design and integration, finalizing our schema and connecting a PostgreSQL database hosted on Neon to the front end, with each requirement backed by a SQL query.</p>
+                        <p>Our team set out to build an app that helps people track what food they have, where it is stored, when it expires, and what they can cook with it. Our first schema had too many tables, and connecting our Lucidchart design, the Neon database and GitHub was slow, especially sharing code across the team. I owned the database integration, and finalized the schema into 12 related tables covering inventory, grocery runs, recipes, usage logs and grocery lists, set up the database in Neon, and connected it to our front end. We delivered a working web app on a live database. We also built our own HTML front end before choosing Lovable for a cleaner final interface, which taught us the differences between code generated by AI and the code we had written by hand.</p>
+                        <p class="links"><a class="btn" href="https://snack-overflow-kitchen.lovable.app" target="_blank">Try the web app</a>
+                            <a class="btn" href="https://github.com/kraf6313/snack-overflow-kitchen" target="_blank">Source code</a></p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <figure>
+                        <div class="paper">
+                            <img src="papers/pages/Inclusive_Leadership_Development_Plan-1.jpg" alt="Inclusive Leadership Development Plan, page 1 of 7">
+                            <img src="papers/pages/Inclusive_Leadership_Development_Plan-2.jpg" alt="Inclusive Leadership Development Plan, page 2 of 7">
+                            <img src="papers/pages/Inclusive_Leadership_Development_Plan-3.jpg" alt="Inclusive Leadership Development Plan, page 3 of 7">
+                            <img src="papers/pages/Inclusive_Leadership_Development_Plan-4.jpg" alt="Inclusive Leadership Development Plan, page 4 of 7">
+                            <img src="papers/pages/Inclusive_Leadership_Development_Plan-5.jpg" alt="Inclusive Leadership Development Plan, page 5 of 7">
+                            <img src="papers/pages/Inclusive_Leadership_Development_Plan-6.jpg" alt="Inclusive Leadership Development Plan, page 6 of 7">
+                            <img src="papers/pages/Inclusive_Leadership_Development_Plan-7.jpg" alt="Inclusive Leadership Development Plan, page 7 of 7">
+                        </div>
+                    </figure>
+                    <div class="project-body">
+                        <p class="subtitle">Business · MGMT 385</p>
+                        <h3>Inclusive Leadership Development Plan</h3>
+                        <p>For MGMT 385, I wrote a plan examining how my identities shape the way I lead, using a personal assessment through the Intercultural Development Inventory and Deloitte’s Six Signature Traits of inclusive leadership. Its core lesson for intercultural communication is that inclusion is not passive. If you do not intentionally include, you unintentionally exclude.</p>
+                        <p>I wanted to understand how being a woman in technical spaces, my Catholic faith, and my close family background shape how I see others and how I lead. I found I tend to assume similarity with people who share my identities, and that my indirect style of avoiding conflict leaves delegated tasks too open ended when I have specific expectations or requirements in mind. This style has led me to avoid uncomfortable discussions, which can be very limiting in relationship. I built a plan to enter unfamiliar settings on my own, like the Hmongtown Market, reflect afterward, practice speaking up, and follow the platinum rule. I learned that choosing to do nothing is still a choice and that being clear is kind. I now delegate with clearer expectations and am more confident and upfront about challenges or disagreements.</p>
+                        <p class="links"><a class="btn" href="papers/Inclusive_Leadership_Development_Plan.pdf" target="_blank">Open PDF</a></p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <figure>
+                        <img src="images/case-competition.jpg" alt="Undergraduate Business Council team in front of the 2nd Annual Sustainability Case Competition title slide">
+                    </figure>
+                    <div class="project-body">
+                        <p class="subtitle">Business · Undergraduate Business Council</p>
+                        <h3>Sustainability Case Competition</h3>
+                        <p>As Director of Sustainability for the Undergraduate Business Council, I led the event planning for a case competition with student scholarships and professional judges. The experience shaped how I think about leadership, delegation, organization, and communication on a team working toward sustainability.</p>
+                        <p>My goal was to put on a large, professional competition that gave students a real platform for sustainability ideas and networking opportunities within the industry.</p>
+                        <p>One thing that didn’t go as I hoped, was that I never compared my judge list with the teammate who handled outreach. It turned out that one judge wasn’t receiving my emails, and I missed them entirely. This mistake revealed to me the cost of trying to take ownership over too many areas at once. Dividing up work is better than becoming stretched too thin. Even when I’m capable of doing it all, I now share ownership and check key details with my team so that there are several layers of accountability so that things like this do not slip through the cracks.</p>
+                    </div>
+                </article>
+                <article class="project">
+                    <figure>
+                        <a href="https://youtu.be/PgBYOVz0FM8" target="_blank"><img src="https://img.youtube.com/vi/PgBYOVz0FM8/hqdefault.jpg" alt="Cover image of my Sardinia study abroad video"></a>
+                    </figure>
+                    <div class="project-body">
+                        <p class="subtitle">Study abroad</p>
+                        <h3>Intercultural Communication and Longevity</h3>
+                        <p>In January 2026 I studied abroad in Sardinia, Italy, a blue zone known for longevity, through an intercultural communication course. This video authentically reveals aspects of the Sardinian culture and their view connecting with other people. Conversations with centenarians shaped how I see community, purpose in work, and the place of technology in a full life.</p>
+                        <p class="links"><a class="btn" href="https://youtu.be/PgBYOVz0FM8" target="_blank">Watch the video</a></p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <figure>
+                        <div class="paper">
+                            <img src="papers/pages/Chinese_Room_Critical_Analysis-1.jpg" alt="The Chinese Room: Do Computers Understand?, page 1 of 1">
+                        </div>
+                    </figure>
+                    <div class="project-body">
+                        <p class="subtitle">Philosophy · Minds, Brains, and Computers</p>
+                        <h3>The Chinese Room: Do Computers Understand?</h3>
+                        <p>For Minds, Brains, and Computers, a philosophy of mind course, I wrote a critical analysis objecting to the claim, based on functionalism, that computers yield good theories of the human mind. Drawing on John Searle’s Chinese Room and responding to Margaret Boden, I argued that artificial intelligence manipulates symbols by following rules, much like a language model predicting words, while the human mind works through experience and understanding concepts. This paper grounds my belief that AI should never be anthropomorphized.</p>
+                        <p class="links"><a class="btn" href="papers/Chinese_Room_Critical_Analysis.pdf" target="_blank">Open PDF</a></p>
+                    </div>
+                </article>
+            </section>
+            <!-- Resume -->
+            <section class="panel" id="resume">
+                <h2>Resume</h2>
+                <div class="resume-page">
+                    <img src="papers/pages/Amber_Kraft_Resume-1.jpg" alt="Amber Kraft's one-page resume">
+                </div>
+                <p class="links"><a class="btn" href="papers/Amber_Kraft_Resume.pdf" target="_blank">Download PDF</a></p>
+            </section>
+            <!-- Reflection -->
+            <section class="panel" id="reflection">
+                <div class="reflection">
+                    <p class="subtitle">Signature Work Reflection</p>
+                    <h2>Ethical AI use</h2>
+                    <p>The intersection of my majors in Computer Science, Data Science, and Business Administration has grown my passion for ethical use of artificial intelligence systems, specifically generative AI. AI is not conscious and cannot think. It should never be anthropomorphized because of the dangers that come from accepting the idea that it has beliefs, intuitions, value, or understands our world. It is common nowadays for large chatbots to use the word “I” or interact with people in a way that creates an illusion of relationship or understanding. When we treat a tool as if it were a person, we start handing it responsibilities that belong to people such as judgment, accountability, responsiveness, and care for the ones affected by a decision. I believe the ethical use of AI is one of the most pressing threats to the common good as these tools are now being built into the systems that decide who gets care, who gets hired, how ideas are implemented, how truth is discerned, and whose voice is heard.</p>
+                    <p>Human connection and relationships are the aspects of our lives that help us live the most. I learned this studying abroad in Sardinia, Italy, which is a blue zone where people commonly live to be over one hundred. The Sardinian villages had never experienced anything near the technology we have in America. The Sardinian people lived present and simple lives with fulfillment and happiness. A main reason for this is having purpose in work. The people in the village were often the only individual that offered their specific trade, for example one goat farmer named Maximo provided all the cheese and milk for the entire village. He felt personally tied to his work and social contributions. This is an aspect I aspire to bring into the computer science world. With so much opportunity, I am focused on applying my efforts into something I can work diligently on to perfect as much as possible and with a clear purpose for my community.</p>
+                    <p>What stayed with me most were my conversations with centenarians. When I asked what mattered most in their long lives, they talked about relationships and knowing other people. They rarely mentioned things they owned or tools they used. Sardinia helped me see technology as something that can often become a replacement for what makes us truly human and what is most important in our lives. If AI is used to stand in for relationships and connection, then it works against the common good even when it makes a business more efficient.</p>
+                    <p>Computer Science taught me how these systems really work in that AI models are built from data, assumptions, and choices made by people whose output is a pattern, not an understanding. Philosophy solidified this for me. In my Minds, Brains, and Computers philosophy class, looking at Searle's Chinese Room clearly revealed the difference between true understanding as humans do and what computers do when they process information and follow instructions. Nothing in the process of statistically manipulating tokens of words amounts to belief or understanding of those words. Data Science sharpened this further. In my DASC 240 technical report, my team was looking into whether music habits affect self reported anxiety based on a survey. After cleaning the data, using backwards elimination, and testing several transformations, our model still did not meet the condition of normality. What became one of the most important things we did was to plainly indicate that our findings should not be used to describe a broader population. I was disappointed our results did not reveal a correlation, but I learned that honesty about the limits of a model is an ethical responsibility and shows strength and accountability rather than weakness. AI tools today often present their outputs with confidence but no true understanding because it is incapable of understanding. I am committed to recognizing and naming those limits even if it makes the work seem less compelling to an outside audience.</p>
+                    <p>Business Administration taught me to ask questions like “who is this for, who is affected, and what is the purpose behind it?” In my internships with UnitedHealth Group, I worked with protected data assets and documented hundreds of access justifications in line with governance protocols. This real world experience showed me that responsible technology depends on the accountability people build around it. I also saw AI being used to help reduce denial rates and speed up claim processing so that people could get access to care quicker. The media often portrayed these same tools negatively. That gap taught me that using AI ethically is not always enough on its own because we also have to communicate clearly how it works, its purpose, and be transparent about risks and addressing misconceptions so people can build trust and understanding. This transparency is especially important in this case when people’s access to healthcare is directly affected by the decisions this technology supports.</p>
+                    <p>My Inclusive Leadership Development Plan in MGMT 385 changed how I think about teamwork and relationship in the workplace and social connections. I learned that inclusion is not passive and that if you do not intentionally include, you unintentionally exclude. Choosing to do nothing is still a choice with an effect. The same is true of AI since a system that is not intentionally designed to serve everyone will quietly leave people out through its training data or assumptions no one questioned. This course also prompted me to reflect on my own tendency to be too indirect when I delegate or have feedback to offer. I have learned that being clear is kind, and that clarity and directness applies to how we explain technology too.</p>
+                    <p>As Director of Sustainability for the Undergraduate Business Council, I organized a sustainability case competition with scholarships and a panel of professional judges. I never cross-checked my judge list with the teammate who handled outreach, and it happened that one judge was not receiving my emails because we had different contact lists. I felt terrible about this mistake and like I had failed. What I learned is that dividing up work is better than becoming stretched so thin that I miss things. I also learned how to appreciate all of the amazing hard work that turned out to be a great event for so many students and not focus so much on one mistake. This helped me focus on running the event smoothly even after finding out about this mix up. Now I share ownership and check key details with my team instead of trying to carry everything myself. I think similarly about how AI is used organizationally. I should not have relied on myself as a single point of failure, similar to how organizations should not hand important decisions to one system without people checking its work. Balance and shared responsibility make people and technology more reliable and trustworthy.</p>
+                    <p>In the CISC 480 capstone, I worked with a team of four students to develop a sustainability game for students to reflect on how they can act more sustainably in their daily college lives. Working with a real community partner reminded me that the best solution is the one that serves the people who will be using it. Playtesting helped reveal this, because oftentimes our team would have ideas of things to change or implement to make the game more developed, but the play testers often appreciated the simplicity of the game because it was easier to follow and for students to not have to read so much text each playthrough. Getting feedback about how simply doing more can sometimes complicate a product or get in the way of its intended purpose reminded me that technology must be designed to fit its audience and goals rather than just the most innovative or impressive idea possible.</p>
+                    <p>My St. Thomas education has been heavily shaped by the Catholic intellectual tradition and the mission to prepare thoughtful professionals committed to the common good. My academic career has given me the skills to go beyond looking at what technology can do and focusing on what it should do. My faith gives me a moral framework for thinking about purpose and the dignity of each person and my studies have given me the tools to act on it.</p>
+                    <p>After graduation, I plan to continue this work by advocating for transparency about what models can and cannot do, by keeping people in the loop on decisions that affect others, innovating with a clear mission, and by building relationships that make people feel seen, known, and loved. Like Maximo in Sardinia, I aspire to feel personally tied to my work and to the community it serves. Technology should help people live more fully and my career is focused on revealing the ways that it can.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>© 2026 Amber Kraft · Built with GitHub Pages</p>
+        </footer>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

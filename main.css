@@ -1,0 +1,293 @@
+/* Colors and fonts */
+:root {
+    --palette-white: #FFFFFF;
+    --palette-blush: #FBF6F3;
+    --palette-brown: #2B2024;
+    --palette-gray: #5C4A50;
+    --palette-light-gray: #7A6A70;
+    --palette-line: #E8D9D3;
+    --palette-dark-rose: #9A5560;
+    --palette-amber: #E3A33B;
+    --palette-dark-amber: #8F5806;
+    --palette-wine: #7A3E48;
+    --palette-light-amber: #F6E6CC;
+    --palette-paper-gray: #EDE3DF;
+
+    --handwritten-font: 'Caveat', cursive;
+    --plain-font: 'DM Sans', Arial, sans-serif;
+}
+
+/* Whole page */
+body {
+    margin: 0;
+    border-top: 6px solid var(--palette-amber);
+    background-color: var(--palette-blush);
+    color: var(--palette-brown);
+    font-family: var(--plain-font);
+    font-size: 12pt;
+    line-height: 1.65;
+}
+
+a {
+    color: var(--palette-dark-rose);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Header with name and tabs */
+.site-header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    padding-top: 28px;
+    border-bottom: 1px solid var(--palette-line);
+}
+
+.brand {
+    margin: 0;
+    padding: 0 0 12px 0;
+    font-family: var(--handwritten-font);
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--palette-brown);
+}
+
+.tabs {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+/* Tab buttons, open tab gets underline */
+.tab {
+    padding: 0 0 10px 0;
+    border: none;
+    border-bottom: 3px solid transparent;
+    background: none;
+    cursor: pointer;
+    font-family: var(--handwritten-font);
+    font-size: 28px;
+    color: var(--palette-wine);
+}
+
+.tab.active {
+    color: var(--palette-brown);
+    font-weight: bold;
+    border-bottom: 3px solid var(--palette-amber);
+}
+
+/* Each tab's section is hidden unless it is active */
+.panel {
+    display: none;
+    padding: 72px 0 96px 0;
+}
+
+.panel.active {
+    display: block;
+}
+
+/* Small labels above headings */
+.subtitle {
+    margin: 0 0 12px 0;
+    font-size: 10pt;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--palette-dark-amber);
+}
+
+h1 {
+    margin: 0;
+    font-family: var(--handwritten-font);
+    font-size: 88px;
+    line-height: 90px;
+}
+
+h2 {
+    margin: 0 0 16px 0;
+    font-family: var(--handwritten-font);
+    font-size: 60px;
+    line-height: 60px;
+}
+
+/* Buttons and links that look like buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border: 2px solid var(--palette-dark-rose);
+    color: var(--palette-dark-rose);
+    font-family: var(--plain-font);
+    font-size: 11pt;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.actions {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+/* Home tab */
+.intro {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 56px;
+    padding-bottom: 56px;
+}
+
+.intro-text {
+    flex: 2;
+    min-width: 300px;
+}
+
+.portrait {
+    flex: 1;
+    min-width: 260px;
+    margin-top: 24px;
+}
+
+.portrait img {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--palette-amber);
+}
+
+/* Skills tab */
+.skill-cols {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 48px;
+    margin-top: 24px;
+}
+
+.skill-cols div {
+    flex: 1;
+    min-width: 280px;
+}
+
+.skill-cols h3 {
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--palette-amber);
+    font-size: 10pt;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--palette-dark-amber);
+}
+
+.skill-cols p {
+    margin: 0;
+    font-size: 14pt;
+    line-height: 2.1;
+}
+
+/* Projects tab */
+.projects-intro {
+    margin: 0 0 40px 0;
+    color: var(--palette-gray);
+}
+
+.project {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px 0;
+    border-top: 1px solid var(--palette-line);
+}
+
+.project figure {
+    flex: 2;
+    min-width: 300px;
+    margin: 0;
+}
+
+.project figure img {
+    box-sizing: border-box;
+    width: 100%;
+    background-color: var(--palette-white);
+    border: 1px solid var(--palette-line);
+}
+
+.project-body {
+    flex: 3;
+    min-width: 300px;
+}
+
+.project-body h3 {
+    margin: 0 0 16px 0;
+    font-family: var(--handwritten-font);
+    font-size: 40px;
+    line-height: 42px;
+}
+
+.project-body p {
+    margin: 0 0 14px 0;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+/* Scroll box for reading papers */
+.paper {
+    max-height: 600px;
+    overflow-y: scroll;
+    padding: 14px;
+    background-color: var(--palette-paper-gray);
+    border: 1px solid var(--palette-line);
+}
+
+.paper img {
+    margin-bottom: 12px;
+}
+
+/* Resume tab */
+.resume-page {
+    max-width: 850px;
+    padding: 14px;
+    background-color: var(--palette-paper-gray);
+    border: 1px solid var(--palette-line);
+}
+
+/* Reflection tab */
+.reflection {
+    max-width: 700px;
+}
+
+.reflection p {
+    margin: 0 0 20px 0;
+    font-size: 14pt;
+    line-height: 1.8;
+}
+
+/* Footer */
+.site-footer {
+    padding: 24px 0 40px 0;
+    border-top: 1px solid var(--palette-line);
+    font-size: 10pt;
+    color: var(--palette-light-gray);
+}
