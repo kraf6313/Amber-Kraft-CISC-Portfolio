@@ -1,4 +1,4 @@
-// The following constants refer to the tab buttons in the html
+// Tab buttons in the html
 
 const HOME_BTN = document.getElementById('home-btn');
 const SKILLS_BTN = document.getElementById('skills-btn');
@@ -7,7 +7,7 @@ const RESUME_BTN = document.getElementById('resume-btn');
 const REFLECTION_BTN = document.getElementById('reflection-btn');
 
 
-// Add event listeners to the buttons
+// Event listeners for the buttons
 
 HOME_BTN.addEventListener('click', () => {showTab('home')});
 SKILLS_BTN.addEventListener('click', () => {showTab('skills')});
@@ -17,7 +17,7 @@ REFLECTION_BTN.addEventListener('click', () => {showTab('reflection')});
 
 
 // Shows one section of the page and hides the others
-// TabName is a string with the id of the section to show, for example 'home'
+// TabName is a string with the id of the section to show
 function showTab(tabName) {
     const SECTIONS = document.querySelectorAll('.panel');
     const TABS = document.querySelectorAll('.tab');
@@ -33,7 +33,4 @@ function showTab(tabName) {
     // Show the chosen section and underline its tab
     document.getElementById(tabName).classList.add('active');
     document.getElementById(tabName + '-btn').classList.add('active');
-
-    // Go back to the top of the page
-    window.scrollTo(0, 0);
 }
