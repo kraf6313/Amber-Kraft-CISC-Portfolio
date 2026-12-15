@@ -27,8 +27,8 @@ After graduation, I plan to continue this work by advocating for transparency ab
 
 ## Site files
 
-`index.html` Contains all page content (Home/About, Skills, Projects, Resume, Reflection) 
+`index.html` Contains all page content (About, Skills, Projects, Resume, Reflection) 
 `main.css` Has colors, fonts and layout 
 `scripts/main.js` Supports tab switching
 `images/` Has pictures used on the site
-`papers/` Are PDFs of my papers and resume, plus page images for the scroll boxes
+`papers/` Are PDFs of my papers and resume with individual page images for the scroll boxes
