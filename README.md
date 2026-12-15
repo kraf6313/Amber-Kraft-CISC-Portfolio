@@ -2,7 +2,7 @@
 A collection of work and stories that showcase skills, education, training, experiences, and hobbies that demonstrate technical depth and ability to apply learning to real-world and human-centered challenges, consistent with the University of St. Thomas’ mission and values.
 **Live site:** https://akraft1234.github.io/Amber-Kraft-CISC-Capstone-Portfolio/
 
-## Holistic Signature Work Reflection: Ethical AI Use
+## Holistic Signature Work Reflection: Innovative Technology and Ethics
 
 *Disciplinary lenses: Computer Science, Data Science, Business Administration, and Philosophy*
 
@@ -23,7 +23,7 @@ Working with a real community partner with my team in the Computer Science Capst
 
 My St. Thomas education has been heavily shaped by the Catholic intellectual and the mission to prepare thoughtful professionals committed to the common good. My academic career has given me the skills to go beyond looking at what technology can do and focusing on what it should do with a focus on the pillar of protecting human dignity in Catholic Social Thought. My faith gives me a moral framework for thinking about impact with purpose and my studies have given me the tools to act on it.
 
-After graduation, I plan to continue this work by advocating for transparency about what models can and cannot do, by keeping people in the loop on decisions that affect others, innovating with a clear mission, and by building relationships that make people feel seen, known, and loved. Like Maximo in Sardinia, I aspire to feel personally tied to my work and to the community it serves. Technology should help people live more fully, and my career is focused on revealing the ways that it can.
+After graduation, I am considering a master's degree in Data Science to deepen my understanding of how models work and where they fall short. Wherever I go, I plan to continue this work by advocating for transparency about what models can and cannot do, by keeping people in the loop on decisions that affect others, innovating with a clear mission, and by building relationships that make people feel seen, known, and loved. Like Maximo in Sardinia, I aspire to feel personally tied to my work and to the community it serves. Technology should help people live more fully, and my career is focused on revealing the ways that it can.
 
 ## Site files
 
